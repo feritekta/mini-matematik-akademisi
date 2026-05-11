@@ -1,0 +1,84 @@
+Mini Matematik Akademisi — Task Listesi
+1. Proje Kurulumu
+ HTML, CSS, JS dosyalarını ayır
+ Temel klasör yapısını oluştur
+ Responsive ana layout oluştur
+ Header ve sidebar tasarla
+2. Sınıf Sistemi
+ 1-5 sınıf seçimi
+ Seçilen sınıfa göre sayı aralığı değişsin
+ Her sınıfa özel konu sistemi ekle
+ Sınıf ilerleme kayıt sistemi
+3. İşlem Sistemi
+ Toplama
+ Çıkarma
+ Çarpma
+ Bölme
+ Karışık işlemler modu
+ Zorluk seviyesi sistemi
+4. Oyun Modları
+ Normal soru modu
+ Problem soru modu
+ Süreli mod
+ Boss level modu
+ Günlük görev modu
+ Sonsuz mod
+5. Soru Motoru
+ Random soru üretimi
+ Problem üretimi
+ Akıllı soru üretici
+ Yanlış yapılan konu tekrar sistemi
+ Dinamik zorluk sistemi
+ Öğretici çözüm sistemi
+6. XP & Level Sistemi
+ XP sistemi
+ Level sistemi
+ Progress bar
+ Rozet sistemi
+ Seri bonus sistemi
+ Günlük giriş ödülü
+7. Kullanıcı Deneyimi
+ Ses efektleri
+ Doğru cevap animasyonu
+ Yanlış cevap animasyonu
+ Konfeti efekti
+ Hover animasyonları
+ Mobil optimizasyon
+8. Görsel Tasarım
+ Modern çocuk teması
+ Gradient arka plan
+ Kart sistemi
+ Çizgi film karakterleri
+ Avatar sistemi
+ Tema değiştirme sistemi
+ Dark mode
+9. Veri Kaydetme
+ localStorage entegrasyonu
+ Kullanıcı kayıt sistemi
+ İlerleme kaydetme
+ Skor geçmişi
+ Başarı geçmişi
+10. İstatistik Sistemi
+ Günlük çözüm sayısı
+ Başarı yüzdesi
+ En iyi skor
+ Grafik sistemi
+ Hangi konuda zorlanıyor analizi
+11. İleri Özellikler
+ Sesli soru okuma
+ Yapay zeka destekli soru sistemi
+ Online leaderboard
+ Arkadaş sistemi
+ Öğretmen paneli
+ Ebeveyn paneli
+12. Backend (Sonraki Aşama)
+ ASP.NET Core API
+ SQL Server bağlantısı
+ JWT Login sistemi
+ Kullanıcı verileri
+ Cloud database
+13. Mobil Uygulama
+ .NET MAUI dönüşümü
+ Android optimizasyonu
+ Bildirim sistemi
+ Offline çalışma sistemi

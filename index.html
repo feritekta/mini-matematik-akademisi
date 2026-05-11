@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Matematik Akademisi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="header">
+
+            <div class="logo">
+                🧠 Mini Matematik Akademisi
+            </div>
+
+            <div class="profile">
+
+                <div class="xp-box">
+                    ⭐ XP: <span id="xp">0</span>
+                </div>
+
+                <div class="level-box">
+                    🏆 Seviye: <span id="level">1</span>
+                </div>
+
+
+                <!-- 🌙 DARK MODE -->
+                <button class="mode-btn" onclick="toggleTheme()">
+                    🌙 Tema
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="main-grid">
+
+            <!-- SIDEBAR -->
+            <div class="sidebar">
+
+                <h2>📚 Sınıf Seç</h2>
+
+                <button class="class-btn active" onclick="selectClass(1,event)">1. Sınıf</button>
+                <button class="class-btn" onclick="selectClass(2,event)">2. Sınıf</button>
+                <button class="class-btn" onclick="selectClass(3,event)">3. Sınıf</button>
+                <button class="class-btn" onclick="selectClass(4,event)">4. Sınıf</button>
+                <button class="class-btn" onclick="selectClass(5,event)">5. Sınıf</button>
+
+                <h2 style="margin-top:25px;">➕ İşlem Türü</h2>
+
+                <button class="operation-btn active" onclick="selectOperation('toplama',event)">Toplama</button>
+                <button class="operation-btn" onclick="selectOperation('cikarma',event)">Çıkarma</button>
+                <button class="operation-btn" onclick="selectOperation('carpma',event)">Çarpma</button>
+                <button class="operation-btn" onclick="selectOperation('bolme',event)">Bölme</button>
+
+                <h2 style="margin-top:25px;">🎯 Zorluk</h2>
+
+                <button class="difficulty-btn active" onclick="selectDifficulty('kolay',event)">🟢 Kolay</button>
+                <button class="difficulty-btn" onclick="selectDifficulty('orta',event)">🟡 Orta</button>
+                <button class="difficulty-btn" onclick="selectDifficulty('zor',event)">🟠 Zor</button>
+                <button class="difficulty-btn" onclick="selectDifficulty('cokzor',event)">🔴 Çok Zor</button>
+
+                <h2 style="margin-top:25px;">🎮 Oyun Modu</h2>
+
+                <button class="mode-btn active" onclick="selectMode('normal',event)">Normal</button>
+                <button class="mode-btn" onclick="selectMode('problem',event)">Problem</button>
+
+                <!-- ⏱ TIMED MODE EKLENDİ -->
+                <button class="mode-btn" onclick="selectMode('timed',event)">⏱ Süreli</button>
+
+            </div>
+
+            <!-- CONTENT -->
+            <div class="content">
+
+                <div class="top-info">
+
+                    <div class="card">
+                        <h3>Doğru</h3>
+                        <p id="correctCount">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Yanlış</h3>
+                        <p id="wrongCount">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Soru</h3>
+                        <p id="questionNumber">1</p>
+                    </div>
+
+                </div>
+
+                <h2 class="topic-title" id="topicTitle">
+                    ➕ Toplama İşlemleri
+                </h2>
+
+                <div class="question-box">
+                    <div class="timer-box">
+                        ⏱ Süre: <span id="timer">20</span>
+                    </div>
+
+                    <div class="question-title">
+                        Soruyu çöz bakalım 👇
+                    </div>
+
+                    <div class="question" id="question">
+                        5 + 3
+                    </div>
+
+                    <input type="number" class="answer-input" id="answer" placeholder="?">
+
+                    <div class="buttons">
+
+                        <button class="btn btn-check" onclick="checkAnswer()">
+                            Kontrol Et
+                        </button>
+
+                        <button class="btn btn-next" onclick="generateQuestion()">
+                            Yeni Soru
+                        </button>
+
+                        <!-- 🎁 DAILY REWARD (OPSİYONEL BUTON) -->
+                        <button class="btn" onclick="dailyReward()">
+                            🎁 Ödül
+                        </button>
+
+                    </div>
+
+                    <div class="message" id="message"></div>
+
+                </div>
+
+                <div class="progress-area">
+
+                    <h3 style="margin-bottom:10px;">
+                        🚀 Seviye İlerlemesi
+                    </h3>
+
+                    <div class="progress-bar">
+                        <div class="progress" id="progress"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
